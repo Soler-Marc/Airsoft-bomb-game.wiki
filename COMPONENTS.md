@@ -1,3 +1,7 @@
+**COMPONENTS**
+
+***
+
 1. [Arduino ](https://drive.google.com/file/d/1_hKCFHLN07KsyejuEwcSdYWTijP6BNVv/view?usp=sharing)
 
 2. [Resistors](https://drive.google.com/file/d/11oR9fCiKTd6J72AQjaOcKscA23CHHUN1/view?usp=sharing)
